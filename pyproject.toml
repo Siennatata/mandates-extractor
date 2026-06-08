@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mandatelens"
+version = "0.1.0"
+description = "Rule-based mandate extraction from UNFCCC decision documents"
+readme = "README.md"
+requires-python = ">=3.11"
+
+dependencies = [
+    "python-docx"
+]
+
+authors = [
+    {name = "SiyiWan"}
+]
+
+[tool.setuptools]
+packages = ["mandates"]

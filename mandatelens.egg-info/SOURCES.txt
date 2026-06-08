@@ -1,0 +1,11 @@
+README.md
+pyproject.toml
+mandatelens.egg-info/PKG-INFO
+mandatelens.egg-info/SOURCES.txt
+mandatelens.egg-info/dependency_links.txt
+mandatelens.egg-info/requires.txt
+mandatelens.egg-info/top_level.txt
+mandates/__init__.py
+mandates/mandates_extractor.py
+tests/test_extractor.py
+tests/test_splitter.py
